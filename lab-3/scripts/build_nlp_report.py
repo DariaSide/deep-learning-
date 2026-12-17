@@ -1,4 +1,3 @@
-"""Generate the report from completed, full MASSIVE experiments."""
 from __future__ import annotations
 
 import argparse
